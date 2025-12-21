@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Luan’s Feuerzangenbowle – Weihnachtsmarktstand in Bayreuth & Reutlingen. Feuer, Duft, Gewürze und gute Laune." />
+
+  <title>Luan’s Feuerzangenbowle</title>
+
+  <!-- Favicon: simple wine-red circle with “L” (safe default) -->
+  <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23810f2a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23fff'%3EL%3C/text%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Optional: you can remove Google Fonts if you prefer fully offline -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#content">Zum Inhalt springen</a>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Startseite">
+        <img class="brand__logo" src="assets/img/logo.jpg" alt="Luan’s Feuerzangenbowle Logo" />
+        <div class="brand__text">
+          <div class="brand__name">Luan’s</div>
+          <div class="brand__sub">Feuerzangenbowle</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          Menü
+          <span class="nav__burger" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__menu" id="navMenu">
+          <a href="#angebot">Angebot</a>
+          <a href="#standorte">Standorte</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#kontakt">Kontakt</a>
+          <a class="nav__cta" href="impressum.html">Impressum</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="badge">Weihnachtsmarkt • Bayreuth & Reutlingen</p>
+          <h1>Feuer. Duft. Wintergefühl.</h1>
+          <p class="lead">
+            Willkommen bei <strong>Luan’s Feuerzangenbowle</strong> – unserem großen Weihnachtsmarktstand,
+            an dem ihr euch aufwärmen, anstoßen und kurz durchatmen könnt.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#standorte">Zu den Standorten</a>
+            <a class="btn btn--ghost" href="#angebot">Was wir anbieten</a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="meta-card">
+              <div class="meta-card__title">Unsere Saison</div>
+              <div class="meta-card__value">Nov – Dez</div>
+              <div class="meta-card__hint">Details ergänzen wir später</div>
+            </div>
+            <div class="meta-card">
+              <div class="meta-card__title">Folgt uns</div>
+              <div class="meta-card__value">
+                <a href="https://www.instagram.com/luansfeuerzangenbowle/" target="_blank" rel="noopener">
+                  @luansfeuerzangenbowle
+                </a>
+              </div>
+              <div class="meta-card__hint">Stories & Updates</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="media-grid">
+            <figure class="media">
+              <img src="assets/img/hero-1.jpg" alt="Platzhalter: Stimmung am Stand (Foto hinzufügen)" loading="lazy">
+              <figcaption>Platzhalter – hier kommt ein Highlight-Foto</figcaption>
+            </figure>
+            <figure class="media">
+              <img src="assets/img/hero-2.jpg" alt="Platzhalter: Feuerzangenbowle in Aktion (Foto hinzufügen)" loading="lazy">
+              <figcaption>Platzhalter – hier kommt euer Signature-Shot</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANGEBOT -->
+    <section class="section" id="angebot">
+      <div class="container">
+        <header class="section__head">
+          <h2>Unser Angebot</h2>
+          <p class="section__sub">
+            Ein kurzer Überblick – Texte, Preise und Specials kannst du später einfach ersetzen.
+          </p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/angebot-1.jpg" alt="Platzhalter: Feuerzangenbowle (Foto hinzufügen)" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>Feuerzangenbowle</h3>
+              <p>
+                Der Klassiker: warm, würzig, mit dem typischen Flammen-Moment am Stand.
+                <span class="muted">(Beschreibung ergänzen)</span>
+              </p>
+              <ul class="list">
+                <li>Option: alkoholfrei <span class="muted">(ergänzen)</span></li>
+                <li>Option: Extra-Schuss <span class="muted">(ergänzen)</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <img src="assets/img/angebot-2.jpg" alt="Platzhalter: Weitere Drinks/Snacks (Foto hinzufügen)" loading="lazy">
+            </div>
+            <div class="card__body">
+              <h3>Weitere Wintersachen</h3>
+              <p>
+                Je nach Markt & Stimmung gibt’s bei uns außerdem:
+                <span class="muted">(Liste/Infos ergänzen)</span>
+              </p>
+              <ul class="list">
+                <li>Heißgetränke <span class="muted">(ergänzen)</span></li>
+                <li>Shots <span class="muted">(ergänzen)</span></li>
+                <li>Snacks <span class="muted">(ergänzen)</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card--wide">
+            <div class="card__body">
+              <h3>Seit wann gibt’s uns?</h3>
+              <p>
+                <strong>Kurzer “Über uns”-Text:</strong> Hier kannst du später eure Geschichte eintragen –
+                wie ihr gestartet seid, was euch ausmacht, warum euer Stand so beliebt ist.
+              </p>
+              <p class="muted">
+                Beispieltext: „Angefangen hat alles mit einer Idee, winterliche Gemütlichkeit und ein echtes
+                Feuer-Ritual auf den Weihnachtsmarkt zu bringen. Seitdem freuen wir uns jedes Jahr über bekannte
+                Gesichter und neue Besucher.“
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STANDORTE (mit Tabs) -->
+    <section class="section section--alt" id="standorte">
+      <div class="container">
+        <header class="section__head">
+          <h2>Standorte & Öffnungszeiten</h2>
+          <p class="section__sub">
+            Wähle deinen Markt – Bayreuth oder Reutlingen. Zeiten/Adresse kannst du später ergänzen.
+          </p>
+        </header>
+
+        <div class="tabs" data-tabs>
+          <div class="tabs__list" role="tablist" aria-label="Standorte auswählen">
+            <button class="tabs__tab is-active" role="tab" aria-selected="true" aria-controls="panel-bayreuth" id="tab-bayreuth">
+              Bayreuth
+            </button>
+            <button class="tabs__tab" role="tab" aria-selected="false" aria-controls="panel-reutlingen" id="tab-reutlingen">
+              Reutlingen
+            </button>
+          </div>
+
+          <div class="tabs__panels">
+            <!-- Bayreuth -->
+            <div class="tabs__panel is-active" role="tabpanel" id="panel-bayreuth" aria-labelledby="tab-bayreuth">
+              <div class="panel-grid">
+                <div class="panel-card">
+                  <h3>Bayreuth – Weihnachtsmarkt</h3>
+                  <p class="muted">Adresse / Platz / Standnummer (ergänzen)</p>
+
+                  <div class="info-grid">
+                    <div class="info">
+                      <div class="info__k">Öffnungszeiten</div>
+                      <div class="info__v">
+                        Mo–Do: <span class="muted">xx:xx – xx:xx</span><br />
+                        Fr–Sa: <span class="muted">xx:xx – xx:xx</span><br />
+                        So: <span class="muted">xx:xx – xx:xx</span>
+                      </div>
+                    </div>
+                    <div class="info">
+                      <div class="info__k">Zeitraum</div>
+                      <div class="info__v"><span class="muted">von … bis …</span></div>
+                    </div>
+                    <div class="info">
+                      <div class="info__k">Hinweis</div>
+                      <div class="info__v"><span class="muted">Sonderöffnungen / Events</span></div>
+                    </div>
+                  </div>
+
+                  <div class="panel-actions">
+                    <a class="btn btn--primary" href="#" aria-disabled="true" onclick="return false;">
+                      Maps-Link (kommt)
+                    </a>
+                    <a class="btn btn--ghost" href="#kontakt">Fragen?</a>
+                  </div>
+                </div>
+
+                <figure class="panel-media">
+                  <img src="assets/img/stand-1.jpg" alt="Platzhalter: Stand Bayreuth (Foto hinzufügen)" loading="lazy">
+                  <figcaption>Platzhalter – Bayreuth-Foto</figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <!-- Reutlingen -->
+            <div class="tabs__panel" role="tabpanel" id="panel-reutlingen" aria-labelledby="tab-reutlingen">
+              <div class="panel-grid">
+                <div class="panel-card">
+                  <h3>Reutlingen – Weihnachtsmarkt</h3>
+                  <p class="muted">Adresse / Platz / Standnummer (ergänzen)</p>
+
+                  <div class="info-grid">
+                    <div class="info">
+                      <div class="info__k">Öffnungszeiten</div>
+                      <div class="info__v">
+                        Mo–Do: <span class="muted">xx:xx – xx:xx</span><br />
+                        Fr–Sa: <span class="muted">xx:xx – xx:xx</span><br />
+                        So: <span class="muted">xx:xx – xx:xx</span>
+                      </div>
+                    </div>
+                    <div class="info">
+                      <div class="info__k">Zeitraum</div>
+                      <div class="info__v"><span class="muted">von … bis …</span></div>
+                    </div>
+                    <div class="info">
+                      <div class="info__k">Hinweis</div>
+                      <div class="info__v"><span class="muted">Sonderöffnungen / Events</span></div>
+                    </div>
+                  </div>
+
+                  <div class="panel-actions">
+                    <a class="btn btn--primary" href="#" aria-disabled="true" onclick="return false;">
+                      Maps-Link (kommt)
+                    </a>
+                    <a class="btn btn--ghost" href="#kontakt">Fragen?</a>
+                  </div>
+                </div>
+
+                <figure class="panel-media">
+                  <img src="assets/img/stand-2.jpg" alt="Platzhalter: Stand Reutlingen (Foto hinzufügen)" loading="lazy">
+                  <figcaption>Platzhalter – Reutlingen-Foto</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>Tipp:</strong> Wenn du mir später Adresse + genaue Öffnungszeiten gibst,
+          setze ich dir die Maps-Links und Daten sauber ein.
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIE -->
+    <section class="section" id="galerie">
+      <div class="container">
+        <header class="section__head">
+          <h2>Galerie</h2>
+          <p class="section__sub">Hier einfach eure besten Instagram-Shots reinwerfen.</p>
+        </header>
+
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="assets/img/gallery/g1.jpg" alt="Platzhalter Galerie 1" loading="lazy">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/gallery/g2.jpg" alt="Platzhalter Galerie 2" loading="lazy">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/gallery/g3.jpg" alt="Platzhalter Galerie 3" loading="lazy">
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/gallery/g4.jpg" alt="Platzhalter Galerie 4" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section section--alt" id="kontakt">
+      <div class="container">
+        <header class="section__head">
+          <h2>Kontakt</h2>
+          <p class="section__sub">Schnellster Weg: Instagram DM. Optional ergänzt du später Mail/Telefon.</p>
+        </header>
+
+        <div class="contact">
+          <div class="contact__card">
+            <h3>Schreib uns</h3>
+            <p>
+              <a class="btn btn--primary" href="https://www.instagram.com/luansfeuerzangenbowle/" target="_blank" rel="noopener">
+                Instagram öffnen
+              </a>
+            </p>
+            <p class="muted">
+              E-Mail/Telefon: <span class="muted">kommt</span><br />
+              Ansprechpartner: <span class="muted">kommt</span>
+            </p>
+          </div>
+
+          <div class="contact__card">
+            <h3>Für Veranstalter</h3>
+            <p class="muted">
+              Du willst uns für ein Event buchen? Hier kann später ein kurzer Text rein:
+              Kapazität, Standgröße, Voraussetzungen (Strom/Wasser), etc.
+            </p>
+            <p>
+              <a class="btn btn--ghost" href="impressum.html">Rechtliches / Impressum</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="footer__brand">© <span id="year"></span> Luan’s Feuerzangenbowle</div>
+          <div class="footer__muted">Bayreuth • Reutlingen • Weihnachtsmarkt</div>
+        </div>
+        <div class="footer__right">
+          <a href="#top">Nach oben</a>
+          <span class="dot" aria-hidden="true">•</span>
+          <a href="impressum.html">Impressum</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
