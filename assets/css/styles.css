@@ -1,1 +1,60 @@
+/* ===== BASIS ===== */
+:root {
+  --wine:#810f2a;
+  --wine2:#a31838;
+  --bg:#fff8f2;
+  --text:#1b1416;
+  --muted:#6d5a60;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===== HEADER ===== */
+header {
+  background: white;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem;
+}
+
+header img {
+  height: 40px;
+}
+
+/* ===== HERO ===== */
+.hero {
+  padding: 3rem 1rem;
+  background: linear-gradient(135deg, var(--wine), var(--wine2));
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: var(--wine);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #eee;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
 
