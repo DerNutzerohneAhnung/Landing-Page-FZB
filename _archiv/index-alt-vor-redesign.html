@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="description" content="Luan's Feuerzangenbowle – Weihnachtsmarktstand in Bayreuth & Reutlingen. Hausgemacht mit Tradition seit über 20 Jahren." />
+
+  <title>Luan's Feuerzangenbowle</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --color-primary: #810f2a;
+      --color-primary-dark: #5c081c;
+      --color-secondary: #d4af37;
+      --color-bg: #fff9f5;
+      --color-bg-alt: #fcece4;
+      --color-text: #2d2426;
+      --color-text-muted: #6d5a60;
+      --color-white: #ffffff;
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --shadow-sm: 0 2px 8px rgba(129, 15, 42, 0.08);
+      --shadow-md: 0 8px 24px rgba(129, 15, 42, 0.12);
+      --container-width: 1100px;
+      --header-height: 80px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
+    body { font-family: 'Inter', sans-serif; background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; overflow-x: hidden; }
+    h1, h2, h3, h4 { font-family: 'Fraunces', serif; font-weight: 700; line-height: 1.2; color: var(--color-primary); }
+    a { text-decoration: none; color: inherit; transition: 0.2s; cursor: pointer; }
+    ul { list-style: none; }
+    
+    /* Bilder-Styling mit Fallback-Farbe */
+    img { 
+      max-width: 100%; 
+      display: block; 
+      border-radius: var(--radius-sm); 
+      background-color: #fcece4; /* Warme Fallback-Farbe */
+    }
+
+    .container { max-width: var(--container-width); margin: 0 auto; padding: 0 1.5rem; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 0.75rem 1.5rem; border-radius: 50px; font-weight: 600; cursor: pointer; font-size: 1rem; border: none; }
+    .btn--primary { background-color: var(--color-primary); color: white; box-shadow: 0 4px 15px rgba(129, 15, 42, 0.3); }
+    .btn--primary:hover { background-color: var(--color-primary-dark); transform: translateY(-2px); }
+    .btn--ghost { background-color: transparent; border: 2px solid var(--color-primary); color: var(--color-primary); }
+    .btn--ghost:hover { background-color: var(--color-primary); color: white; }
+    
+    .section { padding: 5rem 0; }
+    .section--alt { background-color: var(--color-bg-alt); }
+    .muted { color: var(--color-text-muted); font-size: 0.95rem; }
+    .badge { display: inline-block; background: var(--color-secondary); color: var(--color-primary-dark); padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem; }
+
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(255, 249, 245, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(129, 15, 42, 0.1); height: var(--header-height); display: flex; align-items: center; }
+    .header__inner { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; }
+    .brand__logo { height: 50px; width: auto; border-radius: 4px; }
+    .brand__fallback { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; color: var(--color-primary); line-height: 1.1; }
+    .brand__fallback span { display: block; font-size: 0.75rem; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; font-family: 'Inter', sans-serif; }
+
+    .nav__menu { display: flex; gap: 2rem; align-items: center; }
+    .nav__menu a { font-weight: 600; font-size: 0.95rem; color: var(--color-text); }
+    .nav__menu a:hover { color: var(--color-primary); }
+    .nav__toggle { display: none; background: none; border: none; cursor: pointer; color: var(--color-primary); font-weight: 700; }
+
+    .hero { position: relative; padding: calc(var(--header-height) + 4rem) 0 4rem; overflow: hidden; background: linear-gradient(135deg, var(--color-primary), #4a0516); color: white; border-bottom-left-radius: 3rem; border-bottom-right-radius: 3rem; }
+    .hero__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .hero h1 { color: white; font-size: 3.5rem; margin-bottom: 1.5rem; }
+    .hero p.lead { font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem; }
+    .hero__actions { display: flex; gap: 1rem; }
+    .hero__img-main { width: 100%; border-radius: var(--radius-md); box-shadow: 0 20px 40px rgba(0,0,0,0.3); aspect-ratio: 4/3; object-fit: cover; }
+
+    .section__head { text-align: center; margin-bottom: 3rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+    .card { background: white; border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; }
+    .card__media { height: 220px; }
+    .card__media img { width: 100%; height: 100%; object-fit: cover; }
+    .card__body { padding: 1.5rem; flex-grow: 1; }
+    .card__list { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #eee; }
+    .card__list li { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; margin-bottom: 0.3rem; }
+    .card__list li::before { content: "•"; color: var(--color-secondary); font-weight: bold; }
+
+    .donation-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .donation-item { position: relative; }
+    .donation-item img { width: 100%; height: 300px; object-fit: cover; border-radius: var(--radius-md); }
+    .donation-year { position: absolute; bottom: 15px; right: 15px; background: white; color: var(--color-primary); padding: 0.25rem 0.75rem; border-radius: 4px; font-weight: bold; }
+
+    .tabs__list { display: flex; justify-content: center; gap: 1rem; margin-bottom: 2rem; }
+    .tabs__tab { padding: 0.5rem 1.5rem; border: none; background: none; font-family: 'Fraunces', serif; font-size: 1.2rem; cursor: pointer; border-bottom: 3px solid transparent; color: var(--color-text-muted); }
+    .tabs__tab.is-active { color: var(--color-primary); border-bottom-color: var(--color-secondary); }
+    .tabs__panel { display: none; }
+    .tabs__panel.is-active { display: block; }
+    .panel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; background: white; padding: 2rem; border-radius: var(--radius-md); }
+    .panel-grid img { width: 100%; height: auto; object-fit: cover; }
+
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .contact-card { background: white; padding: 2.5rem; border-radius: var(--radius-md); text-align: center; }
+
+    .footer { background: #1a1516; color: rgba(255,255,255,0.6); padding: 3rem 0; text-align: center; }
+    .footer a { text-decoration: underline; margin-left: 10px; font-size: 0.85rem; color: white; }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.5rem; }
+      .hero__inner { grid-template-columns: 1fr; text-align: center; }
+      .hero__actions { justify-content: center; flex-direction: column; }
+      .nav__toggle { display: block; }
+      .nav__menu { position: fixed; top: var(--header-height); left: 0; right: 0; background: white; flex-direction: column; padding: 2rem; box-shadow: 0 10px 20px rgba(0,0,0,0.1); display: none; }
+      .nav__menu.is-open { display: flex; }
+      .panel-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top">
+        <!-- Logo lokal -->
+        <img src="assets/img/logo/logo-luans-quer.png" alt="Logo" class="brand__logo" onerror="this.style.display='none'">
+        <div class="brand__fallback">Luans<span>Feuerzangenbowle</span></div>
+      </a>
+      <nav class="nav">
+        <button class="nav__toggle" id="navToggle">MENÜ</button>
+        <div class="nav__menu" id="navMenu">
+          <a href="#angebot">Angebot</a>
+          <a href="#standorte">Standorte</a>
+          <a href="#engagement">Engagement</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div>
+          <span class="badge">Tradition seit über 20 Jahren</span>
+          <h1>Luans Feuerzangenbowle</h1>
+          <p class="lead">Erleben Sie den Klassiker auf den Weihnachtsmärkten in Bayreuth und Reutlingen.</p>
+          <div class="hero__actions">
+            <a href="#standorte" class="btn btn--primary">Standorte</a>
+            <a href="#angebot" class="btn btn--ghost">Unser Angebot</a>
+          </div>
+        </div>
+        <!-- Lokales Bild vom Stand -->
+        <img src="assets/img/stand/stand-bayreuth-abends.jpg" alt="Weihnachtsmarktstand" class="hero__img-main" onerror="this.style.backgroundColor='#4a0516'">
+      </div>
+    </section>
+
+    <!-- Angebot Section -->
+    <section class="section" id="angebot">
+      <div class="container">
+        <div class="section__head">
+          <h2>Unser Angebot</h2>
+          <p class="muted">Hausgemachte Spezialitäten für kalte Wintertage.</p>
+        </div>
+        <div class="cards">
+          <div class="card">
+            <div class="card__media">
+                <img src="assets/img/deko/zuckerhuete.jpg" alt="Feuerzangenbowle" onerror="this.style.backgroundColor='#810f2a'">
+            </div>
+            <div class="card__body">
+              <h3>Feuerzangenbowle</h3>
+              <p class="muted">Der Klassiker mit brennendem Zuckerhut.</p>
+              <ul class="card__list">
+                <li>Feuerzangenbowle pur</li>
+                <li>Mit Schuss (Amaretto oder Rum)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card__media">
+                <img src="holunderwunder.jpg" alt="Holunderwunder" onerror="this.style.backgroundColor='#d4af37'">
+            </div>
+            <div class="card__body">
+              <h3>Holunderwunder</h3>
+              <p class="muted">Holunderpunsch</p>
+              <ul class="card__list">
+                <li>Holunderpunsch (Alkoholfrei)</li>
+                <li>Optional mit Amaretto</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engagement Section -->
+    <section class="section section--alt" id="engagement">
+      <div class="container">
+        <div class="section__head">
+          <h2>Soziales Engagement</h2>
+          <p class="muted">Seit über 10 Jahren unterstützen wir jährlich lokale Projekte.</p>
+        </div>
+        <div class="donation-grid">
+          <div class="donation-item">
+            <img src="assets/img/engagement/spende-reutlingen-2023.jpg" alt="Engagement 2023" onerror="this.style.backgroundColor='#d4af37'">
+            <div class="donation-year">2023</div>
+          </div>
+          <div class="donation-item">
+            <img src="assets/img/engagement/spende-reutlingen-2024.jpg" alt="Engagement 2024" onerror="this.style.backgroundColor='#5c081c'">
+            <div class="donation-year">2024</div>
+          </div>
+          <div class="donation-item">
+            <img src="assets/img/engagement/spende-reutlingen-2025.jpg" alt="Engagement 2025" onerror="this.style.backgroundColor='#810f2a'">
+            <div class="donation-year">2025</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Standorte Section -->
+    <section class="section" id="standorte">
+      <div class="container">
+        <div class="section__head"><h2>Standorte</h2></div>
+        <div class="tabs">
+          <div class="tabs__list">
+            <button class="tabs__tab is-active" onclick="openCity('bayreuth', this)">Bayreuth</button>
+            <button class="tabs__tab" onclick="openCity('reutlingen', this)">Reutlingen</button>
+          </div>
+          
+          <div id="bayreuth" class="tabs__panel is-active">
+            <div class="panel-grid">
+              <div>
+                <h3>Bayreuth</h3>
+                <p>&nbsp;</p>
+                <p>Christkindlesmarkt am Marktplatz.</p>
+                <p>&nbsp;</p>
+                <p><strong>Öffnungszeiten:</strong><br>Mo-Do: 10:00-19:30<br>Fr-Sa: 10:00-21:00<br>So: 11:00-19:30</p>
+              </div>
+              <!-- Lokales Bild für Bayreuth -->
+              <img src="assets/img/stand/stand-bayreuth-tagsueber-1.jpg" alt="Weihnachtsmarkt Bayreuth" onerror="this.style.backgroundColor='#810f2a'">
+            </div>
+          </div>
+          
+          <div id="reutlingen" class="tabs__panel">
+            <div class="panel-grid">
+              <div>
+                <h3>Reutlingen</h3>
+                <p>&nbsp;</p>
+                <p>Weihnachtsmarkt an der Marienkirche.</p>
+                <p>&nbsp;</p>
+                <p><strong>Öffnungszeiten:</strong><br>So-Do: 11:00-20:30<br>Fr-Sa: 11:00-21:30</p>
+              </div>
+              <!-- Lokales Bild für Reutlingen -->
+              <img src="assets/img/stand/stand-reutlingen-marienkirche.jpg" alt="Weihnachtsmarkt Reutlingen" onerror="this.style.backgroundColor='#810f2a'">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt Section -->
+    <section class="section section--alt" id="kontakt">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Instagram</h3>
+            <p>Folge uns für Impressionen und News.</p>
+            <p>&nbsp;</p>
+            <a href="https://www.instagram.com/luansfeuerzangenbowle/" target="_blank" class="btn btn--primary">@luansfeuerzangenbowle</a>
+          </div>
+          <div class="contact-card">
+            <h3>E-Mail</h3>
+            <p>Fragen oder Reservierungen?</p>
+            <p>&nbsp;</p>
+            <a href="mailto:mail@luansfeuerzangenbowle.de" style="color:var(--color-primary); font-weight:700;">mail@luansfeuerzangenbowle.de</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Luans Feuerzangenbowle | <a href="legal.html">Impressum & Datenschutz</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Navigation Logik
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', (e) => { 
+      e.preventDefault(); 
+      e.stopPropagation(); 
+      navMenu.classList.toggle('is-open'); 
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if(targetId === "#") return;
+        e.preventDefault();
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          navMenu.classList.remove('is-open');
+          const headerOffset = 80;
+          const elementPosition = targetElement.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+          window.scrollTo({ top: offsetPosition, behavior: "smooth" });
+        }
+      });
+    });
+
+    document.addEventListener('click', () => { navMenu.classList.remove('is-open'); });
+
+    // Tabs für Standorte
+    function openCity(cityName, btn) {
+      const panels = document.querySelectorAll('.tabs__panel');
+      const tabs = document.querySelectorAll('.tabs__tab');
+      panels.forEach(p => p.classList.remove('is-active'));
+      tabs.forEach(t => t.classList.remove('is-active'));
+      document.getElementById(cityName).classList.add('is-active');
+      btn.classList.add('is-active');
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum &amp; Datenschutz | Luans Feuerzangenbowle</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2b1b14">
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .wartung { min-height: 60vh; display: flex; align-items: center; }
+    .wartung__box { max-width: 640px; margin: 0 auto; padding: 72px 0; text-align: center; }
+    .wartung__box img { width: 88px; height: 88px; border-radius: 20px; margin: 0 auto 28px; }
+    .wartung__box h1 { font-size: clamp(36px, 6vw, 56px); margin-bottom: 16px; }
+    .wartung__box p { color: var(--creme-text); font-size: 18px; margin-bottom: 32px; }
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo/logo-luans-quer.png" alt="Luan's Feuerzangenbowle, zur Startseite" width="256" height="154">
+      </a>
+    </div>
+  </header>
+  <div class="gingham gingham--band" aria-hidden="true"></div>
+
+  <main class="wartung wood">
+    <div class="container">
+      <div class="wartung__box">
+        <img src="assets/img/logo/icon-zuckerhut-512.png" alt="" width="88" height="88">
+        <p class="script" style="color: var(--gold); margin-bottom: 8px;">Impressum &amp; Datenschutz</p>
+        <h1>Hier wird gerade gearbeitet.</h1>
+        <p>Diese Seite befindet sich momentan in Wartungsarbeiten und ist bald wieder für dich da.</p>
+        <a class="btn btn--red" href="index.html">Zurück zur Startseite</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="gingham gingham--band" aria-hidden="true"></div>
+  <footer class="footer">
+    <p class="container footer__legal" style="margin-top: 0;">© <span id="year">2026</span> Luans Feuerzangenbowle</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
